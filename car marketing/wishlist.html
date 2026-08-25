@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist & Compare - Auto Crafted</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Auto<span>Crafted</span></a>
+    <div class="nav-links">
+      <a href="index.html">Explore</a>
+      <a href="wishlist.html" class="active">Wishlist <span class="wishlist-count">0</span></a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero" style="height: 30vh; background-position: top;">
+    <div class="hero-content">
+      <h1>Your Wishlist</h1>
+      <p>Compare your favorite picks side-by-side.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="empty-wishlist" style="display: none; text-align: center; padding: 5rem 0;">
+      <h2>Your wishlist is empty</h2>
+      <p style="color: var(--text-muted); margin-bottom: 2rem;">Explore our collection and add your dream cars.</p>
+      <a href="index.html" class="btn btn-primary">Start Exploring</a>
+    </div>
+
+    <div id="wishlist-content">
+      <h2 style="font-family: var(--font-heading); margin-bottom: 2rem;">Saved Cars</h2>
+      <div class="cars-grid" id="wishlist-grid" style="margin-bottom: 4rem;">
+        <!-- Saved Cars Injected Here -->
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <h2 style="font-family: var(--font-heading);">Comparison</h2>
+        <p style="color: var(--text-muted);">Comparing top 4 saved cars</p>
+      </div>
+      
+      <div class="compare-container">
+        <table class="compare-table" id="compare-table">
+          <!-- Compare Table Injected Here -->
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/wishlist.js"></script>
+</body>
+</html>

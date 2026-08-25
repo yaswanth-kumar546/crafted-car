@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Crafted - Premium Car Marketplace</title>
+  <meta name="description" content="Discover, compare, and buy your dream car at Auto Crafted. The ultimate premium car marketplace.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Auto<span>Crafted</span></a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Explore</a>
+      <a href="wishlist.html">Wishlist <span class="wishlist-count">0</span></a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Find Your Drive</h1>
+      <p>Explore a meticulously curated selection of premium vehicles designed to elevate your journey.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="layout">
+      
+      <aside class="sidebar">
+        <div class="filter-group">
+          <h3>Brand</h3>
+          <select id="filter-brand">
+            <option value="all">All Brands</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <h3>Body Type</h3>
+          <select id="filter-type">
+            <option value="all">All Body Types</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <h3>Fuel Type</h3>
+          <div class="checkbox-group" id="filter-fuel">
+            <!-- Checkboxes injected by JS -->
+          </div>
+        </div>
+      </aside>
+
+      <section>
+        <div class="cars-grid" id="cars-grid">
+          <!-- Car Cards injected by JS -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/listing.js"></script>
+</body>
+</html>
